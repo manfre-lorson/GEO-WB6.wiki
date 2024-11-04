@@ -18,7 +18,7 @@
 Insert 
 - Host: localhost
 - Database: geo_wb6
-- User: postgres
+- User: postgres 
 - password: add some password
 
 ![connection settings](https://github.com/manfre-lorson/GEO-WB6/blob/main/wikidata/day_01/03_connection_settings.png)
