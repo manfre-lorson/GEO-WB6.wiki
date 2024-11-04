@@ -22,3 +22,16 @@ Insert
 - password: add some password
 
 ![connection settings](https://github.com/manfre-lorson/GEO-WB6/blob/main/wikidata/day_01/03_connection_settings.png)
+
+## add database connection to QGIS
+![image](https://github.com/user-attachments/assets/d0167931-5cfe-41cd-8643-e1688bc516e3)
+
+
+
+**fill data for connection**
+
+
+
+![image](https://github.com/user-attachments/assets/1b7628e0-f49f-4b63-aa13-089ec9ab7b87)
+
+
