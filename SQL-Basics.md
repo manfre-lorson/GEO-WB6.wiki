@@ -1,5 +1,19 @@
 ## SQL
-SQL -- Structures Query Language
+SQL -- Structured Query Language
+
+## needed vocabulary
+- alter
+- insert
+- select
+- where
+- order
+- limit
+- set
+- join
+- on
+- update
+- create
+
 
 ## Structure 
 
@@ -11,5 +25,5 @@ SQL -- Structures Query Language
 
 ### select + where
 1. to search for specific entries and values -- for example: select all columns of table country where column "admin" is equal to France
-1. select * from adminstrative.country where "admin" = 'France';
+1. select * from administrative.country where "admin" = 'France';
 
