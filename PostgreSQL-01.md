@@ -1,12 +1,18 @@
-## create database 
+## create database via cmd / terminal
 1. open cmd / terminal
 1. navigate to c:/programs/qgis../bin
-1. createuser geo_wb6
+1. (createuser geo_wb6)
 1. createdb geo_wb6
 
 ![cmd / terminal](https://github.com/manfre-lorson/GEO-WB6/blob/main/wikidata/day_01/01_cmd_terminal.png)
 
-## open dbeaver and add connection
+## create database via DBeaver
+1. open DBeaver
+1. open new SQL script
+1. enter: create database geo_wb6; --and execute
+
+
+## open dbeaver and add new connection
 ![create connection](https://github.com/manfre-lorson/GEO-WB6/blob/main/wikidata/day_01/02_create_connection.png)
 
 Insert 
