@@ -7,7 +7,7 @@
 ### SQL
 [SQL-Basics](https://github.com/manfre-lorson/GEO-WB6/wiki/SQL-Basics)
 
-### PostgreSQl
+### PostgreSQL
 
 [PostgreSQL-01](https://github.com/manfre-lorson/GEO-WB6/wiki/PostgreSQL-01)
 
