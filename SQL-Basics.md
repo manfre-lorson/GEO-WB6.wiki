@@ -1,18 +1,15 @@
 ## SQL
 SQL -- Structured Query Language
 
-## needed vocabulary
-- alter
-- insert
-- select
-- where
-- order
-- limit
-- set
-- join
-- on
-- update
+## basic vocabulary
+```
+- alter    - insert
+- select   - where
+- order    - limit
+- set      - join
+- on       - update
 - create
+```
 
 
 ## Structure 
