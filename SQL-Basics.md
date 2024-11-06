@@ -21,7 +21,7 @@ SQL -- Structured Query Language
 ([searchsqlserver.techtarget.com](http://searchsqlserver.techtarget.com/feature/How-to-use-the-SELECT-statement-in-SQL))
 
 
-### selects
+### Selects
 ```sql
 -- view table of countries
 select * from administrative.country;
@@ -30,8 +30,58 @@ select * from administrative.country;
 select "admin", iso_a3, geom from administrative.country where "admin" like 'H%';
 ```
 
+### difference between double quotes " and single quotes '
+#### double quotes "
+refers to column names, if column names are written with a upper letters or are similar to sql specific names / functions like: min, max, count
 
-### select + where
-1. to search for specific entries and values -- for example: select all columns of table country where column "admin" is equal to France
-1. select * from administrative.country where "admin" = 'France';
+
+``` sql
+-- select all 
+select admin from administrative.country;
+-- see result
+
+-- rename column
+alter table administrative.country rename column admin to "CountryName" ;
+
+--
+select CountryName from adiminstrative.country; -- this will fail
+
+select "CountryName" from administrative.country;
+```
+
+#### single quotes
+refers to values
+
+``` sql
+select * from administrative.country where "CountryName" = The Bahamas; -- this will fail
+select * from administrative.country where "CountryName" = 'The Bahamas';
+
+```
+### SQL Operators
+
+#### Comparison Operators
+```
+= 	Equal to 	
+> 	Greater than 	
+< 	Less than 	
+>= 	Greater than or equal to 	
+<= 	Less than or equal to 	
+<> 	Not equal to
+```
+
+#### Logical Operators
+```
+AND 	TRUE if all the conditions separated by AND is TRUE 	
+IN 	TRUE if the operand is equal to one of a list of expressions 	
+LIKE 	TRUE if the operand matches a pattern 	
+iLIKE 	TRUE if the operand matches a pattern - case insensitive
+NOT 	Displays a record if the condition(s) is NOT TRUE 	
+OR 	TRUE if any of the conditions separated by OR is TRUE 	
+```
+
+
+
+
+
+
 
