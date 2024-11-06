@@ -17,11 +17,19 @@ SQL -- Structured Query Language
 
 ## Structure 
 
+![grafik](https://github.com/user-attachments/assets/d30f70dd-5e53-4cce-b549-c50f67f1627d)<br>
+([searchsqlserver.techtarget.com](http://searchsqlserver.techtarget.com/feature/How-to-use-the-SELECT-statement-in-SQL))
+
+
 ### selects
-1. select [column names,] from table 
-1. to select all columns from table you can use the asterisk (*)
-1. select * from administrative.country;
-1. to specify columns you would use: select iso_a3, geom from administrative.country;
+```sql
+-- view table of countries
+select * from administrative.country;
+
+-- view table with a subset of 3 columns and with countries starting with H
+select "admin", iso_a3, geom from administrative.country where "admin" like 'H%';
+```
+
 
 ### select + where
 1. to search for specific entries and values -- for example: select all columns of table country where column "admin" is equal to France
