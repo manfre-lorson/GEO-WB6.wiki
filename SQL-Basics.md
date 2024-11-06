@@ -76,7 +76,16 @@ NOT 	Displays a record if the condition(s) is NOT TRUE
 OR 	TRUE if any of the conditions separated by OR is TRUE 	
 ```
 
+## joins
 
+![grafik](https://github.com/user-attachments/assets/cd1b6443-a9d0-46be-ba08-db36daaf6cdf)
+
+
+```sql
+select gb.*, ac."CountryName", ac.geom as countrygeom from gbif as gb 
+left join administrative.country as ac on gb.countrycode = ac.iso_a2 
+where ac."CountryName" =  'Albania';
+```
 
 
 
