@@ -24,7 +24,10 @@
 ### enter your first select statement
 1. in DBeaver
 1. go to SQL Script
-1. execute: select * from administrative.country limit 4;
+1. execute: 
+``` sql
+select * from administrative.country limit 4;
+```
 
 
 
