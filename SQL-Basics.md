@@ -54,7 +54,7 @@ select * from administrative.country where "CountryName" = The Bahamas; -- this 
 select * from administrative.country where "CountryName" = 'The Bahamas';
 
 ```
-### SQL Operators
+## SQL Operators
 
 #### Comparison Operators
 ```
