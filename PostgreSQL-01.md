@@ -1,4 +1,4 @@
-## create database via cmd / terminal
+## create database via cmd / terminal for linux
 1. open cmd / terminal
 1. navigate to c:/programs/qgis../bin
 1. (createuser geo_wb6)
@@ -21,7 +21,8 @@ Insert
 - User: postgres 
 - password: add some password
 
-![connection settings](https://github.com/manfre-lorson/GEO-WB6/blob/main/wikidata/day_01/03_connection_settings.png)
+![grafik](https://github.com/user-attachments/assets/ef83c120-62da-4791-aa33-d9b8ed18c684)
+
 
 ## add postgis to database
 1. open new SQL script
