@@ -78,7 +78,8 @@ OR 	TRUE if any of the conditions separated by OR is TRUE
 
 ## joins
 
-![grafik](https://github.com/user-attachments/assets/cd1b6443-a9d0-46be-ba08-db36daaf6cdf)
+![grafik](https://github.com/user-attachments/assets/814ef63b-8e3d-4a64-86aa-e11dd03e10a5)
+
 
 
 ```sql
