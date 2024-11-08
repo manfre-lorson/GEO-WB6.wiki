@@ -1,7 +1,21 @@
 ## add data to PostgreSQL
 
 ### add table to Postgres
+1. add geo_wb6_test (table from yesterday) to Qgis
+1. load table to postgres
 
+
+![grafik](https://github.com/user-attachments/assets/7f57d1d0-6f37-45c2-a882-3b04a9a6f636)
+
+### enter your first select statement
+1. in DBeaver
+1. go to SQL Script
+1. execute: 
+
+```sql
+select * from geo_wb6_test;
+```
+1. check entries for countrycode
 
 
 ### add schema to database geo_wb6
@@ -24,14 +38,11 @@
 1. add file to schema "administrative"
 1. use table name: country
 
-
-### enter your first select statement
-1. in DBeaver
-1. go to SQL Script
-1. execute: 
 ``` sql
 select * from administrative.country limit 4;
 ```
+
+
 
 
 
