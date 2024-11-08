@@ -1,5 +1,9 @@
 ## add data to PostgreSQL
 
+### add table to Postgres
+
+
+
 ### add schema to database geo_wb6
 1. open DBeaver
 1. open new (or use your existing) SQL script
