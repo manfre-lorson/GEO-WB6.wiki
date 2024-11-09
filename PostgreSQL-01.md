@@ -9,7 +9,10 @@
 ## create database via DBeaver
 1. open DBeaver
 1. open new SQL script
-1. enter: create database geo_wb6; --and execute
+
+``` sql
+create database geo_wb6; 
+```
 
 
 ## open dbeaver and add new connection
@@ -26,7 +29,10 @@ Insert
 
 ## add postgis to database
 1. open new SQL script
-1. execute: create extension postgis;
+
+``` sql
+create extension postgis;
+```
 
 ## add database connection to QGIS
 ![image](https://github.com/user-attachments/assets/d0167931-5cfe-41cd-8643-e1688bc516e3)
