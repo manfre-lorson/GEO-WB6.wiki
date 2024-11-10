@@ -89,22 +89,34 @@ OR 	TRUE if any of the conditions separated by OR is TRUE
 ```
 
 #### wildcards
-
 ```
-% 
-_
-
+_    One letter
+%    Unknown number of letters
 ```
 
 For using like / ilike, you need wildcards
 
 To select all countries starting with E
 
+``` SQL
+Select * from administrative.country where “admin” like ‘E%’;
+
+—- search for countries having a w in name
+Select * from administrative.county where “admin” ilike ‘%w%’;
+
+—- search for country codes ending with ‘er’
+Select * from administrative.country where iso_a3 ilike ‘_er’;
+
+—- combine wildcards
+Select * from administrative.country where “admin” ilike ‘_b%’;
+```
+
 #### query your data with different operators
 
 ``` SQL
 
-
+Select “admin”, geom from administrative.country where iso_a3 ilike ‘_s_’ or iso_a3 ilike ‘f%’;
+```
 
 ## JOINS
 
