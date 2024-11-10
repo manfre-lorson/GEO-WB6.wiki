@@ -4,7 +4,7 @@ SQL -- Structured Query Language
 ## overview 
 
 ``` sql
-Create -- user, database, table, view, index, extension
+Create -- user, database, schema, table, view, index, extension
 Alter —- change properties of user, database, table
 Insert —- insert data into table
 Update —- update existing entries 
@@ -14,12 +14,12 @@ Drop —- delete user, database, table, view
 
 ## basic vocabulary
 ```
-- alter  - insert
+- alter    - insert
 - select   - where
 - order    - limit
 - set      - join
 - on       - update
-- create
+- create   - group by
 ```
 
 
@@ -77,6 +77,7 @@ select * from administrative.country where "CountryName" = 'The Bahamas';
 <> 	Not equal to
 ```
 
+
 #### Logical Operators
 ```
 AND 	TRUE if all the conditions separated by AND is TRUE 	
@@ -86,6 +87,24 @@ iLIKE 	TRUE if the operand matches a pattern - case insensitive
 NOT 	Displays a record if the condition(s) is NOT TRUE 	
 OR 	TRUE if any of the conditions separated by OR is TRUE 	
 ```
+
+#### wildcards
+
+```
+% 
+_
+
+```
+
+For using like / ilike, you need wildcards
+
+To select all countries starting with E
+
+#### query your data with different operators
+
+``` SQL
+
+
 
 ## JOINS
 
@@ -107,7 +126,27 @@ create table people ("fid" serial, "name" varchar(25), firstname varchar(25), co
 Insert into people ("name", firstname, countrycode3, city) values ('Mustermann', 'Max', 'GER', 'Musterstadt');
 ```
 
+Add an additional entry
 
+``` SQL
+Select * from people;
+```
+
+
+## alter table and update 
+
+``` sql
+Alter table people add column inhabitants integer;
+
+Select * from people;
+
+Update people set inhabitants = 123456; —- updates all rows
+
+—- updat just on line
+Update people set inhabitants = 654321 where “name” = ‘Mustermann’;
+
+—- better to use primary key for update
+```
 
 
 
