@@ -1,9 +1,20 @@
 ## SQL
 SQL -- Structured Query Language
 
+## overview 
+
+``` sql
+Create -- user, database, table, view, index, extension
+Alter —- change properties of user, database, table
+Insert —- insert data into table
+Update —- update existing entries 
+Select —- query the data inside a database
+Drop —- delete user, database, table, view
+```
+
 ## basic vocabulary
 ```
-- alter    - insert
+- alter  - insert
 - select   - where
 - order    - limit
 - set      - join
