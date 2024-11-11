@@ -1,6 +1,8 @@
 ## add gbif data
-download gbif data from:
-[gbif-data](https://github.com/manfre-lorson/GEO-WB6/blob/main/PostgreSQL-data/0024914-241024112534372.csv)
+original webpage of gbif: [gbif.org ](https://www.gbif.org/occurrence/map?occurrence_status=present)
+
+download subset of gbif data from:
+[subset-gbif-data](https://github.com/manfre-lorson/GEO-WB6/blob/main/PostgreSQL-data/0024914-241024112534372.csv)
 
 load the data as delimited text to qgis
 ![grafik](https://github.com/user-attachments/assets/fa422406-c667-4174-adeb-5ff1bba59b50)
