@@ -133,7 +133,8 @@ where ac."CountryName" =  'Albania';
 
 ## CREATE TABLE and INSERT data
  ```sql
-create table people ("fid" serial, "name" varchar(25), firstname varchar(25), countrycode3 varchar(3), city varchar(20));
+create table people ("fid" serial, "name" varchar(25), firstname varchar(25), 
+countrycode3 varchar(3), city varchar(20));
 
 Insert into people ("name", firstname, countrycode3, city) values ('Mustermann', 'Max', 'GER', 'Musterstadt');
 ```
